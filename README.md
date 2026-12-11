@@ -1,2 +1,3 @@
-IT and Decision Analytics ('28) @ Ukrainian Catholic University
-SWE Intern @ Fluxon
+**IT and Decision Analytics student ('28)** @ [Ukrainian Catholic University](https://ucu.edu.ua/en/)
+
+**SWE Intern** @ [Fluxon](https://www.fluxon.com/)
